@@ -1,3 +1,7 @@
+## Bash Path to Windows - One liner
+
+Convert WSL (Windows Subsystem For Linux) to Windows Path (eg for Powershell -File on bash side)
+
 ```sh
 BASEDIR=$(dirname $0)
 echo "$BASEDIR" # /mnt/c/Users/mapoart/.nexssCli/bin
